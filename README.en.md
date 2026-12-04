@@ -34,3 +34,7 @@ The report confirms functional integration of the software tools. Screenshots re
 - [Time series](docs/database/README.en.md)
 - [Panels and queries](docs/dashboards/README.en.md)
 - [Results and scope](docs/results/README.en.md)
+
+## Documentary research
+
+[Research: Comparative Evaluation of IoT and LoRaWAN Platforms](docs/research/README.en.md)
