@@ -34,3 +34,7 @@ El informe confirma la interconexión funcional de las herramientas. Las captura
 - [Series temporales](docs/database/README.md)
 - [Galería y consultas](docs/dashboards/README.md)
 - [Resultados y alcance](docs/results/README.md)
+
+## Investigación documental
+
+[Investigación: Evaluación Comparativa de Plataformas IoT y LoRaWAN](docs/research/README.md)
