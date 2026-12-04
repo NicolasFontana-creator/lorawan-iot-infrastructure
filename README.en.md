@@ -38,3 +38,5 @@ The report confirms functional integration of the software tools. Screenshots re
 ## Documentary research
 
 [Research: Comparative Evaluation of IoT and LoRaWAN Platforms](docs/research/README.en.md)
+
+[View the project in Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/en/projects/lorawan-iot-infrastructure/)
